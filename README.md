@@ -13,6 +13,26 @@ A BigQuery SQL project on **why deliveries, returns and reviews go wrong**.
 - Size issue is their top return reason, closely followed by product damage
 - All 7 warehouses have similar late rates (41.98% to 43.64%)
 
+## 📸 Results
+
+<details>
+<summary><b>🚚 Late deliveries by shipping method</b></summary>
+
+![Late by method](images/late_by_method.png)
+</details>
+
+<details>
+<summary><b>⭐ Late vs on-time ratings</b></summary>
+
+![Late vs rating](images/late_vs_rating.png)
+</details>
+
+<details>
+<summary><b>↩️ Return rate by category</b></summary>
+
+![Return rate](images/return_rate.png)
+</details>
+
 ## 💡 Recommendations
 1. Review Same-Day and Standard delivery promises
 2. Add clear size charts for Footwear and Fashion
